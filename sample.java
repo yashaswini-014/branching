@@ -1,8 +1,8 @@
-public class Sample {
+public class sample {
 
     private String name;
 
-    public Sample(String name) {
+    public sample(String name) {
         this.name = name;
     }
 
@@ -11,7 +11,7 @@ public class Sample {
     }
 
     public static void main(String[] args) {
-        Sample obj = new Sample("Yashu");
+        sample obj = new sample("Yashu");
         obj.display();
     }
 }
